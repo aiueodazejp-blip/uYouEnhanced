@@ -184,7 +184,6 @@ jobs:
           else
             echo "SPONSORBLOCK_ENABLED=0" >> Makefile
           fi
-          curl -L "https://github.com/castdrian/Gonerino/releases/download/v1.8.10/dev.adrian.gonerino_1.8.10_iphoneos-arm64.deb" -o Tweaks/Gonerino.deb
 
           make package THEOS_PACKAGE_SCHEME=rootless IPA=Payload/YouTube.app FINALPACKAGE=1
           echo "package=$(ls -t packages | head -n1)" >> $GITHUB_OUTPUT
