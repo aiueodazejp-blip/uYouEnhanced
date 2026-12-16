@@ -295,6 +295,7 @@ jobs:
         run: |
           IPA_IN="main/packages/${{ steps.build_package.outputs.package }}"
           OUTNAME="uYouEnhanced_${{ env.YT_VERSION }}_v${{ inputs.uyou_version }}.ipa"
+          curl -L "https://github.com/castdrian/Gonerino/releases/download/v1.8.10/dev.adrian.gonerino_1.8.10_iphoneos-arm64.deb" -o main/packages/Gonerino.deb
           tweaks="OpenYouTubeSafariExtension.appex"
           for f in main/packages/*.deb; do
             [ -f "$f" ] && tweaks="$tweaks $f"
